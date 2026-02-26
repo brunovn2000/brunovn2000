@@ -36,25 +36,23 @@ Desenvolvedor **Full Stack** focado em construir produtos de ponta a ponta — *
 
 ---
 
-<!--
-
 ## ⭐ Projetos em destaque 
-
-> Dica: escolha 4–6 projetos “com cara de produto” e pin no seu perfil.
 
 - 🔎 **Observatório Jurídico / Data Pipeline** — ETL + API + Dashboard  
   `ETL → Postgres → Django API → Dashboard`  
-  Repo: https://github.com/brunovn2000/SEU_REPO_1
+  Repo: https://github.com/brunovn2000/api-data-jud
+  Repo: https://github.com/brunovn2000/etl-data-jud
+  Repo: https://github.com/brunovn2000/dashboard-datajud-nuxt
+
 
 - ⚖️ **Busca de Jurisprudência por Teses** — busca guiada e ranking  
-  Repo: https://github.com/brunovn2000/SEU_REPO_2
+  Repo: https://github.com/brunovn2000/jurisprudencia-api
+  Repo: https://github.com/brunovn2000/jurisprudencia-nuxt
 
-- 💳 **Gateway de Pagamento (Pix/Boleto/Cartão)** — integrações + webhooks + logs  
-  Repo: https://github.com/brunovn2000/SEU_REPO_3
 
-- 🧱 **Admin/Dashboard Template Custom** — UI, KPIs e componentes reutilizáveis  
-  Repo: https://github.com/brunovn2000/SEU_REPO_4
--->
+- 💳 **Sistema de atendimento juridico (Pix/Boleto/Cartão)** — integrações + webhooks + logs  
+  Repo: https://github.com/brunovn2000/brunovn2000/api-anjusPAJ
+
 ---
 
 ## 📈 GitHub Stats
